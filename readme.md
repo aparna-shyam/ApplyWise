@@ -22,10 +22,3 @@
 - **Environment:** Dotenv for secure secret management
 
 ---
-
-## 🚀 Getting Started
-
-### 1. Clone the repository
-```bash
-git clone [https://github.com/your-username/applywise.git](https://github.com/your-username/applywise.git)
-cd applywise
